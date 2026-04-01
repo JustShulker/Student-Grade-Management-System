@@ -1,0 +1,16 @@
+[
+    {
+        "student_id": "1",
+        "name": "Sendil",
+        "grades": {
+            "Sendil": 70.0
+        }
+    },
+    {
+        "student_id": "2",
+        "name": "Adam",
+        "grades": {
+            "Adam": 56.0
+        }
+    }
+]
